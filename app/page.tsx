@@ -1,8 +1,6 @@
 import HeroSection from "@/components/sections/HeroSection";
 import ProblemSection from "@/components/sections/ProblemSection";
-import RootCauseSection from "@/components/sections/RootCauseSection";
 import SolutionSection from "@/components/sections/SolutionSection";
-import ScopeSection from "@/components/sections/ScopeSection";
 import RoiSection from "@/components/sections/RoiSection";
 import PilotFormSection from "@/components/sections/PilotFormSection";
 
@@ -11,9 +9,7 @@ export default function HomePage() {
     <main>
       <HeroSection />
       <ProblemSection />
-      <RootCauseSection />
       <SolutionSection />
-      <ScopeSection />
       <RoiSection />
 
       {/* Mid-page CTA */}
